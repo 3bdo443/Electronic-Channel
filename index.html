@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#020818">
+<title>Electronic Channel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Amiri:wght@400;700&family=Playfair+Display:wght@600;700;800;900&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sand.css">
+</head>
+<body>
+<div id="physicsBg">
+  <div class="atom-orbit"></div>
+  <div class="atom-orbit"></div>
+  <div class="atom-orbit"></div>
+  <div class="atom-orbit"></div>
+  <svg class="wave-svg" viewBox="0 0 1440 180" preserveAspectRatio="none">
+    <path d="M0,90 C240,20 480,160 720,90 C960,20 1200,160 1440,90 L1440,180 L0,180 Z" fill="url(#waveGrad)"/>
+    <defs>
+      <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#3b9eff"/>
+        <stop offset="50%" stop-color="#00e5ff"/>
+        <stop offset="100%" stop-color="#8b5cf6"/>
+      </linearGradient>
+    </defs>
+  </svg>
+  <div class="physics-eq" style="top:12%;left:6%;font-size:1.4rem;animation-delay:0s">E = mc²</div>
+  <div class="physics-eq" style="top:28%;right:8%;font-size:1.2rem;animation-delay:-3s">V = IR</div>
+  <div class="physics-eq" style="top:55%;left:10%;font-size:1.1rem;animation-delay:-6s">F = ma</div>
+  <div class="physics-eq" style="top:72%;right:14%;font-size:1.3rem;animation-delay:-9s">λ = h/p</div>
+  <div class="physics-eq" style="top:88%;left:20%;font-size:1rem;animation-delay:-12s">PV = nRT</div>
+  <div class="physics-eq" style="top:42%;right:22%;font-size:1.15rem;animation-delay:-15s">ΔxΔp ≥ ℏ/2</div>
+</div>
+
+<div id="app"></div>
+<div id="toastBox"></div>
+<div id="modalRoot"></div>
+
+<div id="loadingScreen" style="position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;background:#020818;color:#00e5ff;font-family:Cairo,sans-serif;flex-direction:column;gap:20px">
+  <div style="font-size:2rem">⚛</div>
+  <div style="font-weight:700">جارِ تحميل البيانات من السيرفر...</div>
+  <div style="font-size:.8rem;color:#6d8aa8">يرجى الانتظار</div>
+</div>
+
+<script src="sand.js"></script>
+</body>
+</html>
